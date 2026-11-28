@@ -1,0 +1,22 @@
+name: LASTSEEN
+version: '${project.version}'
+main: me.josema.horror.Main
+# Paper 26.x usa la numeración por años. Se carga en Paper 26.3 o superior.
+api-version: '26.3'
+authors: [josema, nicolarark]
+description: Un servidor de Minecraft de 2016. Un chico que desapareció. Alguien sigue conectado.
+commands:
+  lastseen:
+    description: LASTSEEN
+    usage: /lastseen info
+    # Sin permiso aquí: "story" es para todos; el resto de subcomandos comprueba lastseen.admin.
+    aliases: [lseen]
+permissions:
+  lastseen.admin:
+    description: Administración y pruebas de LASTSEEN
+    default: op
+    children:
+      lastseen.story: true
+  lastseen.story:
+    description: /lastseen story y /lastseen cuaderno (lo que se sabe del servidor)
+    default: true

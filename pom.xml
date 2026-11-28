@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>me.josema</groupId>
+  <artifactId>lastseen</artifactId>
+  <version>1.5.0-beta</version>
+  <packaging>jar</packaging>
+  <name>LASTSEEN</name>
+
+  <properties>
+    <!-- Paper 26.x (Minecraft 26.1+) exige Java 25 tanto para ejecutar como para compilar
+         contra su API (las clases de paper-api 26.x están compiladas para Java 25). -->
+    <maven.compiler.release>25</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <!-- Desde 26.1 Paper usa <versión>.build.<build>-<canal> en vez de -R0.1-SNAPSHOT.
+         Compilar contra el build 242 funciona en el 262 (misma API 26.3). Si tu caché
+         de Maven no lo encuentra, pon aquí el build exacto que tengas. -->
+    <paper.version>26.3.build.242-stable</paper.version>
+  </properties>
+
+  <repositories>
+    <repository>
+      <id>papermc</id>
+      <url>https://repo.papermc.io/repository/maven-public/</url>
+    </repository>
+  </repositories>
+
+  <dependencies>
+    <dependency>
+      <groupId>io.papermc.paper</groupId>
+      <artifactId>paper-api</artifactId>
+      <version>${paper.version}</version>
+      <scope>provided</scope>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <finalName>LASTSEEN-${project.version}</finalName>
+    <resources>
+      <!-- Solo plugin.yml se filtra (para ${project.version}). config.yml NO: lleva
+           textos con llaves y barras que el filtrado de Maven podría estropear. -->
+      <resource>
+        <directory>src/main/resources</directory>
+        <filtering>true</filtering>
+        <includes>
+          <include>plugin.yml</include>
+        </includes>
+      </resource>
+      <resource>
+        <directory>src/main/resources</directory>
+        <filtering>false</filtering>
+        <excludes>
+          <exclude>plugin.yml</exclude>
+        </excludes>
+      </resource>
+    </resources>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+      </plugin>
+    </plugins>
+  </build>
+</project>

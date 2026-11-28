@@ -1,0 +1,1320 @@
+#! LASTSEEN — EL ÚLTIMO REGISTRO (texto canónico, 1.4.2)
+#! Fuente ÚNICA del libro del juego (/lastseen story) y del PDF: si cambias algo aquí, cambia en los dos.
+#! Marcado: '@ ' título | '# PARTE | subtítulo' | '## capítulo' | '~ ' subtítulo | '> ' cita o registro
+#!          '---' cambio de escena | '[foto:clave]' fotografía | '#!' comentario
+#! Voces:   '>chat [nombre] texto' chat DEL JUEGO | '>msg Nombre | texto' mensajes fuera del juego
+#!          '>tel QUIEN | texto' llamada (sin QUIEN: acotación)
+#! Reparto: {proo} {juanma} {abel} {dani} {helper} {joker} (lore.cast.* en config.yml)
+@ LASTSEEN | EL ÚLTIMO REGISTRO
+Una historia sobre la memoria, la culpa y las cosas que permanecen cuando alguien deja de estar.
+
+# PRÓLOGO | El mundo que encontraron
+
+4 de octubre de 2026
+El pendrive estaba dentro de una caja de cartón que llevaba años sin abrirse.
+Había cables de red, adaptadores, un disco duro externo que ya no funcionaba y varios dispositivos que probablemente habían dejado de ser útiles antes de que alguien se acordara de guardarlos. En una esquina, entre dos bolsas de plástico, había una memoria USB negra con una etiqueta escrita a mano:
+> ASIR — MINECRAFT — 2016
+{dani} la encontró mientras ordenaba unas cajas. No recordaba haberla guardado, aunque reconoció inmediatamente la letra. La conectó al ordenador esperando encontrar alguna práctica de clase, una copia de seguridad o, con suerte, fotografías de aquella época.
+En su interior había varias carpetas.
+> server
+> world
+> world_nether
+> plugins
+> backups
+> old
+Tardó unos segundos en entender lo que estaba viendo.
+Era el servidor.
+El servidor de Minecraft que habían montado durante el curso de ASIR, casi diez años atrás. El mundo en el que habían construido un castillo, levantado casas, explorado cuevas y pasado incontables tardes después de clase. El mismo mundo que, en algún momento, habían dejado de visitar sin que nadie organizara una despedida.
+Dani le escribió a Ale.
+>msg {dani} | Tío, he encontrado una cosa.
+>msg Ale | ¿Qué?
+>msg {dani} | El servidor de Minecraft.
+>msg Ale | ¿Cuál?
+>msg {dani} | El nuestro. El de 2016.
+La respuesta llegó casi inmediatamente.
+>msg Ale | No me jodas.
+Durante aquella noche intercambiaron capturas antiguas y recuerdos. Hablaron del castillo, de la torre del spawn, de la granja comunitaria y de las discusiones por los cofres. Recordaron a quienes entraban todos los días y a quienes aparecían una vez por semana. Algunos nombres seguían resultándoles familiares; otros parecían pertenecer a personas que habían conocido en otra vida.
+El servidor había sido pequeño. No era una comunidad pública ni un proyecto especialmente ambicioso. Era un mundo privado para compañeros de clase. Un lugar donde podían conectarse después de las clases, hablar mientras construían y continuar una conversación que había empezado por la mañana en el aula.
+Decidieron recuperar el mundo.
+Las copias de seguridad no eran idénticas. Había varias versiones de la carpeta, algunas incompletas, otras copiadas a mano y otras que parecían contener únicamente una parte del mundo. No estaba claro cuál era la última versión íntegra. Había datos de jugador que aparecían duplicados y referencias a entidades que no estaban presentes en todas las copias.
+NicolARark les ayudó a revisar los archivos y preparar una recuperación.
+La primera sesión fue normal.
+El spawn seguía allí. La torre de Ale se levantaba por encima de los árboles. El castillo de Dani conservaba sus murallas y sus pasillos inacabados. La granja comunitaria estaba cubierta de hierba y algunos cultivos habían desaparecido, pero la distribución de los caminos seguía siendo reconocible.
+Dani recorrió el castillo durante unos minutos.
+>chat [{dani}] qué horror de decoración
+>chat [Ale] lo hicimos nosotros
+>chat [{dani}] por eso
+Se rieron, cada uno delante de su pantalla.
+Era extraño ver aquel mundo otra vez. Las construcciones parecían más pequeñas de lo que recordaban. Los caminos eran cortos, las casas estaban demasiado cerca unas de otras y los materiales que en su momento habían costado horas conseguir ahora no tenían ningún valor.
+Sin embargo, había algo reconfortante en reconocer cada rincón.
+Después de recorrer el spawn, Dani decidió explorar las casas que quedaban más alejadas. Encontró varias construcciones abandonadas y algunos cofres con objetos sin importancia. En una ladera había una casa pequeña de madera y piedra, con un tejado incompleto y una extensión que parecía haber quedado a medio construir.
+Sobre la puerta había un cartel:
+> {proo}
+Dani reconoció el nombre.
+—{juanma}.
+Ale se acercó.
+—¿Esa era su casa?
+—Creo que sí.
+Entraron.
+La casa tenía una habitación principal, una cama y varios cofres. En la parte trasera había una ampliación sin terminar. Una pared llegaba hasta la mitad de la altura prevista y una hilera de bloques parecía indicar dónde debía haber una ventana.
+Al salir por la puerta principal encontraron un camino de tierra que descendía por la ladera. Estaba iluminado con antorchas y continuaba hacia el bosque.
+No era un camino especialmente bonito. Tenía curvas extrañas, desniveles y tramos que parecían haber sido reparados varias veces.
+Pero alguien se había preocupado de mantenerlo.
+Dani siguió las antorchas hasta una pequeña casa situada al otro lado de la pendiente.
+—¿De quién era esta?
+Ale miró la construcción.
+—{abel}.
+El nombre no les resultaba desconocido. Recordaban a {abel} como uno de los compañeros que había jugado durante los primeros meses del servidor. Sin embargo, al intentar recordar cuándo había dejado de conectarse, ninguno supo dar una fecha concreta.
+Volvieron a la casa de {juanma}.
+En uno de los cofres había un libro sin título.
+La primera página decía:
+Si encuentras esto, no cambies nada.
+Dani cerró el libro.
+No sabían todavía qué estaban mirando.
+Tampoco sabían que aquella casa iba a convertirse en el centro de todo lo que estaban a punto de descubrir.
+
+# PARTE I | Septiembre: un mundo nuevo
+
+## El comienzo del curso
+
+El curso 2016-2017 había empezado hacía unas semanas.
+El ciclo de Administración de Sistemas Informáticos en Red tenía sus propias rutinas. Las aulas estaban llenas de ordenadores que tardaban demasiado en arrancar, prácticas que no funcionaban a la primera y compañeros que siempre parecían saber algo que los demás no sabían. Había conversaciones sobre sistemas operativos, redes, servidores y cualquier otra cosa que pudiera servir para aplazar una entrega.
+La mayoría se conocía de clase. Algunos ya habían coincidido antes; otros apenas habían hablado durante los primeros días.
+Minecraft apareció como una idea para pasar el rato.
+{dani} y th2canary, a quien todos llamaban Ale, tenían experiencia suficiente para montar un servidor privado. No pretendían crear una comunidad grande. Querían un mundo para los compañeros, con unas normas sencillas y espacio suficiente para que cada uno hiciera lo que quisiera.
+El servidor se abrió en septiembre.
+Junto a la plataforma del spawn, Ale clavó un cartel con las normas. Eran siete. Las seis primeras las escribieron entre los dos administradores en una tarde; la séptima apareció al día siguiente, escrita por MarranoRajoy, y nadie se molestó en quitarla.
+> No llorar si te matan.
+El cartel estuvo allí todo el curso. Con el tiempo, alguien le puso una antorcha encima para que se pudiera leer de noche.
+El spawn era una plataforma sencilla rodeada de árboles. Ale construyó una torre para que sirviera de referencia. Dani empezó un castillo cerca de una colina y, poco después, ambos decidieron ampliar el proyecto para convertirlo en el punto central del mundo.
+{helper} empezó a explorar las cuevas cercanas. Le gustaba encontrar entradas, dejar pequeños refugios y colocar carteles para recordar por dónde había llegado. {joker} se ocupó de organizar una granja comunitaria, aunque su concepto de organización consistía principalmente en que nadie tocara sus cultivos sin permiso.
+Leo aparecía de vez en cuando con proyectos propios. No tenía una construcción principal especialmente definida y solía moverse por diferentes zonas del mapa.
+61boy y spamtong631 eran jugadores habituales. Entraban, hablaban, construían y discutían como los demás. Sus nombres aparecían en el chat con la misma naturalidad que cualquier otro.
+Una tarde, 61boy escribió:
+>chat [61boy] llevo 61 bloques y todavía no he encontrado nada
+>chat [{joker}] llevas 61 bloques de retraso
+>chat [spamtong631] XDDDD
+Nadie guardó aquella conversación. No tenía nada de especial.
+Y eso era precisamente lo que hacía que el servidor pareciera un lugar real.
+No todos los jugadores tenían una función. No todas las construcciones eran importantes. Había casas feas, caminos que no llevaban a ninguna parte, cofres llenos de basura y conversaciones que nadie recordaría dos días después.
+El mundo no estaba construido alrededor de una historia.
+La historia ocurrió dentro de él.
+
+## {abel}
+
+{abel} no fue el primer jugador en construir una casa, pero sí uno de los primeros en alejarse del spawn.
+Eligió una ladera con vistas a un valle. Construyó una casa pequeña, con paredes de madera, una base de piedra y una terraza estrecha. Colocó flores junto a la entrada y dejó una ventana orientada hacia el paisaje.
+No era una construcción espectacular. Le interesaba más que fuera cómoda.
+{juanma} se instaló en una zona cercana, aunque entre ambas casas había una pendiente incómoda y un pequeño tramo de bosque.
+Al principio, {abel} iba a visitarlo atravesando el terreno directamente. Después decidió construir un camino.
+{juanma} se burló de la idea.
+—Si quieres venir a mi casa, camina.
+—Eso hago.
+—Pues no hagas una carretera.
+—No es una carretera.
+—Es una carretera de tierra.
+—Pues no la uses.
+{juanma} terminó ayudándolo.
+El camino avanzaba por la ladera con una curva que {abel} había añadido para evitar un desnivel. Tenía antorchas colocadas a distancias irregulares y algunos tramos de tierra que nunca llegaron a cubrir con piedra.
+Con el tiempo se convirtió en una de las rutas más utilizadas de aquella zona.
+{abel} y {juanma} eran amigos, aunque no eran idénticos ni estaban siempre de acuerdo. {abel} tenía una paciencia que a {juanma} le faltaba. Podía pasar veinte minutos buscando un material concreto mientras {juanma} se desesperaba porque quería terminar la construcción cuanto antes.
+{juanma} era más meticuloso. Si una pared no quedaba como había imaginado, la rompía y volvía a levantarla. Si alguien modificaba algo suyo, quería saber quién había sido. No siempre era fácil tratar con él cuando se obsesionaba con una idea.
+{abel} solía reírse de eso.
+—No pasa nada por dejar algo mal hecho.
+—Sí pasa.
+—¿Qué pasa?
+—Que está mal hecho.
+—Ya, pero sigue siendo una casa.
+Fuera del servidor también compartían parte de su tiempo. Estudiaban en el mismo ciclo, hablaban de las clases y se enviaban mensajes durante las tardes. No tenían que estar siempre juntos. Había días en los que apenas hablaban y otros en los que una conversación terminaba alargando la noche.
+{abel} tenía la costumbre de enseñarle cosas a {juanma}. Una canción que había descubierto, una fotografía, una ruta que le parecía interesante o un vídeo absurdo que le había hecho reír.
+{juanma} no siempre reaccionaba con entusiasmo. A veces respondía con una frase corta o se burlaba de la elección. Pero miraba las cosas que {abel} le enviaba.
+A finales de septiembre, {abel} empezó a construir una ampliación en su casa. Quería añadir un pequeño almacén y una habitación con más espacio.
+{juanma} le dijo que el tejado estaba mal.
+{abel} le respondió que nadie le había pedido opinión.
+Al día siguiente, {juanma} apareció con materiales para ayudarlo.
+No hablaron de ello.
+
+## La rutina
+
+Durante octubre, el servidor se convirtió en parte de la rutina del grupo.
+Había tardes con muchos jugadores conectados y otras en las que apenas aparecían dos o tres. Las construcciones avanzaban lentamente. El castillo de Dani y Ale crecía por encima del resto, mientras que las casas más pequeñas empezaban a formar una especie de barrio alrededor de los caminos.
+{helper} dejaba refugios en las cuevas. {joker} discutía por la granja. Leo aparecía con recursos que nadie recordaba haberle pedido. 61boy y spamtong631 se conectaban para hacer sus cosas y hablar con los demás.
+En el chat había discusiones absurdas, bromas y mensajes que hoy no tendrían ningún significado.
+La vida del servidor era repetitiva.
+Alguien preguntaba quién tenía hierro. Otro pedía ayuda para encontrar una casa. Alguien moría en una cueva y culpaba a la conexión. Un jugador prometía que iba a terminar una construcción antes de desconectarse y no volvía a tocarla durante una semana.
+{abel} y {juanma} seguían utilizando el camino entre sus casas.
+A veces se encontraban allí. Otras veces uno dejaba objetos en un cofre para el otro.
+Había una pequeña lámpara junto a la puerta de {abel} que {juanma} había colocado después de que este se quejara de que la entrada quedaba demasiado oscura.
+La lámpara no tenía ninguna importancia.
+Hasta que la tuvo.
+
+# PARTE II | Noviembre: alguien en el bosque
+
+## La primera vez
+
+La primera aparición ocurrió a finales de octubre, aunque {juanma} no recordó la fecha exacta.
+Estaba en su casa, trabajando en la ampliación. Le faltaba madera y salió a buscarla cerca del bosque.
+Al regresar, vio algo entre los árboles.
+Al principio creyó que era otro jugador. Sin embargo, no había ningún nombre sobre la figura. Su silueta era demasiado estrecha y demasiado alta. Parecía tener los brazos largos, aunque la distancia dificultaba calcular su tamaño.
+{juanma} se detuvo.
+La figura estaba inmóvil.
+No tenía una postura de combate. No llevaba objetos visibles ni parecía estar realizando ninguna acción del juego.
+Simplemente estaba allí.
+{juanma} giró la cámara para comprobar que no fuera una sombra. Cuando volvió a mirar, había desaparecido.
+Pensó que sería un error.
+No hizo una captura.
+La segunda vez ocurrió el 8 de noviembre.
+Esta vez la figura estaba al otro lado del camino, cerca de la casa de {abel}. Parecía mirar hacia la puerta.
+{juanma} avanzó unos bloques.
+La figura giró la cabeza lentamente.
+No fue un movimiento brusco. No pareció una animación de ataque. Su cabeza simplemente cambió de dirección hasta quedar orientada hacia {juanma}.
+Él retrocedió.
+La figura desapareció detrás de los árboles.
+Esta vez hizo una captura de pantalla.
+La guardó en una carpeta junto a otras imágenes del servidor.
+No se la enseñó a nadie.
+
+## La conversación
+
+Unos días después, {juanma} decidió contárselo a {abel}.
+—Creo que hay algo por mi casa.
+—¿Un creeper?
+—No.
+—¿Un enderman?
+—No es un mob.
+{abel} se rio.
+—Pues será un jugador.
+—No tiene nombre.
+—A lo mejor está agachado.
+—No es eso.
+{juanma} intentó describirlo. Dijo que era muy alto, que parecía tener los brazos demasiado largos y que la cabeza no tenía una forma normal.
+{abel} escuchó.
+—¿Te ha atacado?
+—No.
+—¿Te ha seguido?
+—No exactamente.
+—Entonces, ¿qué hace?
+{juanma} tardó en responder.
+—Me mira.
+{abel} lo observó durante unos segundos.
+—Hazle una captura la próxima vez.
+{juanma} ya tenía una, pero no se la enseñó.
+---
+No fue el único.
+Hacia el 10 de noviembre, {helper} salía de una cueva al norte de la casa de {juanma} cuando vio algo de pie en el borde del bosque. Estaba demasiado lejos para distinguir el nombre. Pensó que era alguien con una skin rara y volvió a meterse en la cueva a por su pico.
+Cuando salió, no había nadie.
+Escribió en el cartel de su refugio lo mismo que escribía siempre, las coordenadas de vuelta. Debajo, con letra más pequeña, añadió una línea que no tenía nada que ver con orientarse.
+> algo alto en el borde
+No se lo contó a nadie. Pensó que sería una broma de {juanma}.
+Durante los días siguientes, la figura volvió a aparecer. Algunas veces estaba al fondo del bosque. Otras, junto a la casa de {juanma} o cerca del camino.
+Nunca se acercaba.
+Nunca corría.
+Nunca atacaba.
+Parecía interesada en observar la casa y a quienes pasaban por delante.
+{abel} empezó a bromear con ello.
+—¿Ha vuelto tu invitado?
+{juanma} fingía molestarse.
+—Cállate.
+—A lo mejor quiere entrar.
+—No tiene gracia.
+—Pues ponle una cama.
+{juanma} no se reía, pero tampoco dejaba de hablar con él.
+La idea de que alguien más conociera el asunto le resultaba tranquilizadora. {abel} no lo tomaba completamente en serio, pero tampoco lo trataba como a un idiota.
+El 12 de noviembre, {abel} visitó la casa de {juanma}. Se quedaron mirando el bosque desde la terraza.
+No vieron nada.
+—No hay nadie —dijo {abel}.
+—Ayer estaba ahí.
+—Pues hoy no.
+—No creo que se haya ido.
+{abel} se apoyó en la barandilla.
+—¿Y qué quieres que hagamos?
+{juanma} miró hacia los árboles.
+—Quiero saber qué es.
+{abel} se quedó callado.
+—Pues habrá que encontrarlo.
+No era una promesa solemne. No era una decisión trascendental. Era la respuesta de un amigo que quería ayudar.
+Y {juanma} la aceptó.
+
+## La otra aparición
+
+{juanma} había visto algo fuera del servidor.
+Eso era lo que nunca terminaba de explicar.
+Según sus primeros relatos, había sido durante una salida por el Barranco de San Miguel, en Valsequillo, cerca de Los Llanetes. No recordaba el día exacto. Decía que había visto una silueta enorme entre las cañas, al pie de unos bancales abandonados, en un sitio donde todavía quedaban construcciones antiguas del agua: una acequia seca, un estanque vacío y la boca tapiada de una mina.
+Al principio creyó que era un perro.
+Después pensó que podía tratarse de una persona.
+Cuando la figura se levantó, dejó de parecer cualquiera de las dos cosas.
+{juanma} no lo contó todo de una vez. Hablaba de fragmentos: un cuerpo oscuro, una cabeza que parecía animal, unos brazos demasiado largos. A veces decía que había visto ojos. Otras veces afirmaba que no había podido distinguir la cara.
+{abel} le preguntó si estaba seguro de que no había sido un animal.
+{juanma} respondió que sí.
+Le explicó que la criatura parecía caminar de una forma extraña. No corría como un perro ni avanzaba como una persona. Se mantenía erguida, pero su silueta parecía cambiar según la distancia.
+{abel} no estaba convencido.
+Sin embargo, aceptó acompañarlo.
+No quería que {juanma} siguiera yendo solo a aquel lugar. También sentía curiosidad por la mina de la que {juanma} hablaba y por los caminos de la zona.
+Quedaron para el sábado 19 de noviembre.
+
+# PARTE III | Los Llanetes
+
+## El paisaje
+
+El Barranco de San Miguel atraviesa Valsequillo de arriba abajo. Baja desde la caldera de Tenteniguada, pasa junto al casco y sigue hacia Telde, cada vez más encajado entre laderas de piedra y bancales.
+No era un bosque aislado del mundo. Había caminos de tierra entre fincas, muros de piedra seca que sostenían bancales en los que ya no se plantaba nada, almendreros, tuneras, pitas y cañaverales donde el cauce guardaba humedad. En el fondo, entre eucaliptos, quedaban acequias, estanques y ruinas de antiguos molinos de agua. En las laderas de Los Llanetes y de Tecén había cuevas que se habían usado como casas desde mucho antes de que nadie escribiera esos nombres.
+El agua había sido siempre lo importante allí. Para sacarla del interior de la tierra se excavaron minas: túneles largos y estrechos, hechos a pico, que seguían la humedad dentro de la roca. Una de ellas estaba en Los Llanetes, en la orilla derecha del barranco, casi a la altura del cauce. La boca llevaba años tapiada con un muro de mampostería. En el dintel, entre pintadas, todavía se leía una fecha: 14-4-1914.
+Pero la mina tenía otra entrada.
+Más arriba, en el Barranquillo de las Hoyas, que baja hasta el de San Miguel, se abría una boca de ventilación. La gente mayor la llamaba la campana. Era un agujero bajo entre las piedras, medio escondido por tuneras y cañas, del que salía una rampa en espiral que descendía hacia el agua.
+{juanma} había estado allí antes.
+{abel} solo conocía la zona de pasar por la carretera.
+No hay una explicación clara de por qué {juanma} quería volver a un sitio que le daba miedo. Quizá necesitaba que alguien más lo viera. Quizá necesitaba que alguien le dijera que no había nada.
+
+## El sábado
+
+19 de noviembre de 2016
+Quedaron durante la tarde, en la parada de la guagua de La Barrera.
+{abel} llevaba una mochila pequeña, agua, una linterna y el teléfono. {juanma} llevaba otra linterna y una cámara compacta.
+El plan era bajar por los caminos de los bancales hasta el barranco, subir por el barranquillo hasta la campana y hacer fotografías. No pretendían entrar. No pretendían pasar demasiado tiempo allí.
+Durante la primera parte del trayecto hablaron de cosas normales. Comentaron una práctica del ciclo, una entrega pendiente y una conversación que habían tenido durante la semana. {abel} se quejó de que {juanma} había elegido una ruta más larga de lo necesario.
+{juanma} le dijo que no sabía orientarse.
+{abel} respondió que, si se perdían, al menos podrían echarle la culpa a él.
+Se rieron.
+La tarde estaba tranquila. Bajaron por un camino de tierra entre bancales, junto a muros de piedra que nadie había vuelto a levantar, y cruzaron el cauce entre cañas y eucaliptos. A medida que avanzaban, el ruido de la carretera quedó atrás. Solo se oía el agua, en algún sitio, sin que se viera de dónde venía.
+Pasaron junto a la boca tapiada. {abel} leyó la fecha del dintel en voz alta y le hizo gracia.
+—Mil novecientos catorce. Más vieja que mi abuela.
+Subieron por el barranquillo.
+Encontraron la campana al pie de una pared de roca.
+Era baja y estrecha: había que agacharse para mirar dentro. Las tuneras cubrían parte del acceso y el interior bajaba en curva hacia la oscuridad. Del fondo subía un aire húmedo y frío. No había señales recientes de actividad humana.
+{juanma} sacó la cámara compacta y le hizo una fotografía a la entrada. El flash iluminó la boca de la mina durante un instante: piedra húmeda, raíces, una rampa de tierra que bajaba.
+Ninguno de los dos miró la pantalla.
+{abel} iluminó el interior.
+—¿Es aquí?
+{juanma} asintió.
+—Creo que sí.
+—¿Crees?
+—Es el sitio.
+No entraron inmediatamente.
+Se quedaron fuera, mirando la abertura. La luz de las linternas iluminaba una parte de la pared húmeda y un suelo irregular. El aire parecía más frío dentro.
+Entonces escucharon una voz.
+—Juanma.
+Era una voz masculina.
+Sonaba cercana, como si alguien estuviera detrás de ellos.
+{juanma} se volvió.
+No había nadie.
+{abel} lo miró.
+—¿Has sido tú?
+—No.
+La voz volvió a sonar.
+—Juanma, ven.
+Esta vez parecía venir del interior.
+{abel} levantó la linterna.
+—¿Hay alguien ahí?
+{juanma} lo agarró del brazo.
+—No entres.
+—¿Por qué?
+—Porque no hay nadie.
+—Pues alguien ha hablado.
+La voz volvió a escucharse.
+Esta vez dijo el nombre de {abel}.
+No sonó como una grabación. No tenía un tono artificial ni parecía una voz reproducida por un aparato. Sonaba como alguien conocido llamándolo desde unos metros más adelante.
+{abel} se quedó quieto.
+{juanma} también.
+—¿Hay alguien dentro? —preguntó {abel}.
+{juanma} negó con la cabeza.
+—No.
+—¿Cómo lo sabes?
+No respondió.
+Entonces la voz volvió a hablar.
+Era la voz de {juanma}.
+—{abel}, ven.
+Pero {juanma} estaba junto a él.
+
+## La entrada
+
+{abel} se agachó y dio un paso hacia la rampa.
+{juanma} lo sujetó.
+—No.
+—Hay alguien.
+—No hay nadie.
+—Acabo de escucharte.
+—No era yo.
+La voz volvió a sonar desde dentro.
+{abel} intentó mirar más allá de la primera vuelta de la rampa. {juanma} lo agarró con más fuerza.
+Durante unos segundos discutieron en voz baja. {abel} quería saber quién estaba allí. {juanma} solo quería marcharse.
+Entonces algo se movió en la oscuridad.
+La linterna iluminó una silueta al fondo.
+Era demasiado alta para aquel pasadizo.
+La cabeza parecía rozar el techo de la mina. El cuerpo era estrecho, casi sin volumen, y los brazos descendían a ambos lados hasta una altura imposible. La superficie parecía cubierta de pelo oscuro, aunque la luz no permitía distinguir si era pelo o una textura irregular.
+La cabeza tenía un perfil parecido al de un perro, pero no era exactamente un hocico. Había algo humano en la forma del cráneo y algo animal en la manera en que la silueta se inclinaba.
+{abel} dejó de moverse.
+{juanma} sintió que el brazo que sujetaba a su amigo se tensaba.
+La figura no avanzó.
+No necesitó hacerlo.
+Desde el fondo llegó una voz.
+—{abel}.
+Era {juanma}.
+No una voz parecida.
+No una imitación aproximada.
+Era su voz.
+{abel} giró la cabeza hacia él.
+{juanma} negó inmediatamente.
+—No soy yo.
+La figura volvió a hablar.
+—Ven.
+{abel} soltó una frase que {juanma} no recordaría después.
+La linterna tembló.
+Por un instante, la silueta pareció estar mucho más cerca. {juanma} vio una parte de su cabeza y creyó distinguir dos puntos brillantes, aunque nunca estuvo seguro de si eran ojos o un reflejo.
+Entonces ocurrió algo que no pudo explicar.
+La voz salió de detrás de ellos.
+La misma voz.
+El mismo tono.
+El mismo nombre.
+{abel} se volvió.
+{juanma} soltó su brazo.
+No fue una decisión consciente. No calculó las consecuencias. No pensó en pedir ayuda ni en intentar sacar a {abel} de allí. El miedo le hizo retroceder y, cuando quiso reaccionar, ya estaba alejándose de la entrada.
+Escuchó a {abel} llamarlo.
+Después escuchó su propia voz.
+No supo distinguir cuál de las dos había pronunciado su nombre.
+Corrió.
+No miró atrás.
+El camino de regreso se convirtió en una sucesión de cañas, muros de piedra, bancales y terreno irregular. En algún momento creyó oír pasos detrás de él. En otro, escuchó a {abel} gritar.
+No se detuvo.
+Cuando llegó arriba, a la carretera, se dio cuenta de que estaba solo.
+No sabía cuánto tiempo había pasado.
+No sabía dónde estaba exactamente.
+Y no sabía si {abel} seguía en la mina.
+
+## El regreso
+
+{juanma} regresó sin {abel}.
+No hay un testigo que pueda describir con precisión el momento en que llegó. Tampoco existe una grabación completa de aquella tarde.
+Las versiones posteriores coinciden en que volvió solo y que tardó en explicar lo ocurrido.
+Durante un tiempo no supo cómo actuar. Había escuchado a su amigo, había visto algo dentro de la mina y había huido. No sabía si {abel} había salido por otra parte, si seguía dentro o si lo que había escuchado era real.
+La idea de regresar lo aterrorizaba.
+La idea de no regresar le resultaba insoportable.
+Y, por encima de todo, no sabía cómo contarle a nadie que había dejado allí a su amigo.
+
+# PARTE IV | El que volvió solo
+
+## La búsqueda
+
+La desaparición de {abel} se comunicó a su familia esa misma noche. A las 23:15, al ver que no volvía ni contestaba, su madre llamó a la Guardia Civil. Por la mañana empezó una búsqueda en el entorno donde había sido visto por última vez.
+Las personas que participaron en los primeros contactos con los equipos de búsqueda no disponían de una descripción clara del recorrido. {juanma} dijo que habían estado caminando y que se habían separado. Explicó que había buscado a {abel} por los alrededores, pero no supo precisar con exactitud dónde lo había visto por última vez.
+La llamada a emergencias se registró a las 20:07, más de una hora después de que {juanma} saliera del camino. La hizo él, desde la carretera. Años después apareció una transcripción entre los archivos del pendrive, en la carpeta old. Nadie sabe cómo llegó allí.
+~ Llamada al 112 — 19 de noviembre de 2016, 20:07 (fragmento)
+>tel OPERADORA | ¿Le oyó llamar? ¿Oyó algo?
+>tel | (once segundos sin respuesta)
+>tel {juanma} | Su voz.
+>tel OPERADORA | ¿Cómo dice?
+>tel {juanma} | Nada. No oí nada.
+Esa noche hubo una segunda llamada. Entró a las 20:31 desde el teléfono de {abel}. Duró cuarenta y un segundos. Nadie habló. La operadora dejó anotado un único detalle: de fondo se oía agua corriendo.
+El teléfono de {abel} nunca apareció.
+No mencionó al principio la campana de la mina ni que se habían acercado a ella.
+Tampoco explicó la voz.
+Cuando le preguntaron por qué no había pedido ayuda inmediatamente, dijo que estaba asustado y que no sabía qué hacer.
+La respuesta no convenció a todos.
+No había pruebas de que {juanma} hubiera hecho daño a {abel}, pero tampoco existía una explicación satisfactoria de por qué había regresado solo.
+La búsqueda no obtuvo un resultado concluyente.
+No se encontró a {abel}.
+No se encontró un objeto que permitiera determinar qué había sucedido.
+No hubo una prueba definitiva de que hubiera entrado en la mina.
+La desaparición quedó sin resolver.
+
+## Las conversaciones
+
+Durante los días siguientes, la noticia llegó a compañeros y conocidos.
+El lunes, Canarias7 publicó una pieza breve en la sección de Gran Canaria: un joven desaparecido en el Barranco de San Miguel, un amigo que había vuelto solo, perros, vecinos, el 062. No decía su nombre. Tampoco hablaba de la mina.
+{juanma} la imprimió en la biblioteca del instituto, la dobló en cuatro y no se la enseñó a nadie. Años después aparecieron dos copias: una escaneada, en la carpeta old del pendrive; la otra, copiada a mano en un libro del juego, en un cofre de su ampliación.
+Algunos preguntaban si había novedades. Otros evitaban hablar del tema. Había quien creía que {abel} se habría marchado por su cuenta y quien pensaba que {juanma} estaba ocultando algo.
+{juanma} dejó de responder a muchos mensajes.
+Cuando alguien le preguntaba por {abel}, decía que no sabía nada.
+Cuando insistían, se enfadaba.
+Pero también le molestaba que dejaran de preguntar.
+Una conversación recuperada años después muestra cómo había empezado a aislarse.
+~ Conversación privada (mensajes) — fecha no confirmada
+>msg Amigo | ¿Sabes algo de {abel}?
+>msg {proo} | no
+>msg Amigo | ¿Has hablado con su familia?
+>msg {proo} | no quiero hablar de eso
+>msg Amigo | solo preguntaba
+>msg {proo} | pues no preguntes
+La conversación termina ahí.
+No hay una respuesta posterior.
+
+## La cámara
+
+{juanma} tardó tres semanas en sacar la tarjeta de memoria de la cámara.
+Cuando lo hizo, copió las fotografías al ordenador sin mirarlas, en una carpeta que llamó «no». Había veintitrés. Las primeras eran de clase y de una comida familiar. Las últimas eran de aquella tarde: un muro de piedra, un camino estrecho, {abel} de espaldas con la mochila, la pared de roca.
+La última era la de la entrada.
+> DSC_0119.JPG — 19/11/2016
+[foto:camara-1911]
+El flash había iluminado bien la primera parte del pasadizo. Más allá, la luz se perdía. En la parte oscura, a una altura que no encajaba con nada, había dos puntos claros.
+Podían ser gotas de agua. Podía ser el reflejo de la propia linterna en la roca mojada.
+{juanma} no amplió la imagen.
+Meses después, la convirtió en un mapa del juego, píxel a píxel, con una de esas herramientas que transformaban imágenes en mapas de Minecraft. Lo hizo con otras capturas también. Nadie sabe por qué.
+Quizá le resultaba más fácil mirarlas allí dentro, en un mundo donde las cosas no podían salir de un marco.
+
+## La culpa
+
+{juanma} no era una persona que supiera explicar bien lo que sentía.
+Podía discutir durante horas por una construcción, pero no encontraba palabras para hablar de lo que había ocurrido.
+En su cabeza, la secuencia se repetía de formas distintas.
+A veces recordaba que {abel} había entrado primero.
+Otras veces estaba seguro de que él lo había soltado.
+En algunas versiones escuchaba a {abel} llamándolo desde dentro. En otras, la última voz era la suya.
+Lo que no cambiaba era el final.
+Él había vuelto.
+{abel} no.
+La culpa no lo convirtió inmediatamente en una persona distinta. Seguía teniendo momentos normales, conversaciones cotidianas y días en los que podía distraerse con otras cosas. Pero la desaparición se había instalado en su vida como un ruido constante.
+No sabía si había abandonado a {abel}, si había intentado salvarlo o si había huido de algo que ninguno de los dos podía comprender.
+Y no podía soportar la posibilidad de que hubiera elegido salvarse a sí mismo.
+
+# PARTE V | La casa que no termina
+
+## Volver al servidor
+
+{juanma} siguió entrando al servidor.
+Al principio lo hacía como antes. Se conectaba, revisaba sus construcciones y hablaba con los demás. Sin embargo, cada vez pasaba más tiempo dentro de su casa.
+La extensión seguía sin terminar.
+Había una pared que no llegaba al techo y un espacio donde debía haber una ventana. {juanma} tenía materiales suficientes para terminarla, pero no lo hacía.
+En cambio, comenzó a modificar el camino hacia la casa de {abel}.
+Colocaba antorchas donde faltaban. Reparaba los tramos de tierra. Añadía bloques de piedra en las partes más inclinadas. Algunas veces cambiaba un bloque y lo volvía a colocar en el mismo sitio.
+El camino se convirtió en una tarea interminable.
+No estaba construyendo algo nuevo.
+Estaba manteniendo algo que ya existía.
+
+## Los cofres
+
+Los cofres de {juanma} empezaron a organizarse de una forma diferente.
+Los objetos que había intercambiado con {abel} estaban separados del resto. No eran objetos únicos ni especialmente valiosos. Había bloques, herramientas, comida y materiales que cualquiera podía conseguir.
+Pero {juanma} no quería que nadie los tocara.
+Una tarde, alguien modificó por accidente una parte de su casa.
+La reacción fue desproporcionada.
+>chat [{proo}] no toques eso
+>chat [{joker}] era sin querer
+>chat [{proo}] pues no lo toques
+>chat [{joker}] vale vale
+Después de aquello, {juanma} empezó a desconfiar de cualquier cambio en sus construcciones.
+Si alguien abría un cofre, preguntaba quién había sido. Si desaparecía un bloque, revisaba la zona. Si alguien colocaba una antorcha en un lugar distinto, la retiraba.
+No parecía enfadado porque los objetos fueran importantes.
+Parecía enfadado porque alguien había cambiado algo que él intentaba conservar exactamente como estaba.
+
+## La habitación inferior
+
+En algún momento, excavó una habitación bajo su casa.
+La entrada estaba oculta tras una sección del suelo. No era una cámara grande ni una construcción especialmente elaborada. Tenía una mesa, un cofre y varios carteles.
+En la pared escribió:
+> NO CAMBIAR
+En otra:
+> AQUÍ ESTABA
+Y en una tercera:
+> NO LO DEJÉ PORQUE QUISIERA
+Había un cuarto cartel en el suelo, en una esquina. Estaba colocado de espaldas, contra la pared, como si no quisiera que se leyera desde la escalera. Para leerlo había que agacharse a su lado y asomarse.
+> {ABEL} NO SALIÓ
+La habitación no contenía una explicación completa.
+Contenía fragmentos.
+Un libro tenía varias frases tachadas. Otro incluía coordenadas. Había páginas vacías y otras en las que una misma oración aparecía escrita varias veces.
+Uno de los libros decía:
+> LO QUE RECUERDO
+> {abel} estaba delante de mí.
+> La voz salió de dentro.
+> Era mi voz.
+> Yo estaba fuera.
+> No tendría que haberlo soltado.
+> No sé si llegó a salir.
+> No sé si me siguió.
+> No sé si volvió conmigo.
+La última página tenía una frase distinta:
+> No lo dejé allí porque quisiera.
+---
+Fuera, en una loma desde la que se veía la casa, empezó a levantar algo con bloques oscuros. Subía y bajaba por un pilar de tierra. Cada pocos días añadía una pieza y quitaba otra.
+Era alta. Demasiado alta para ser un jugador. Tenía las piernas dobladas hacia atrás, como las de un perro que intentara estar de pie, y un brazo que bajaba más que la cadera. La cabeza era pequeña, con un hocico apenas marcado. Encima de la cabeza puso dos cuernos que se curvaban hacia atrás.
+Nunca la terminó.
+
+## La galería de memoria
+
+A finales de noviembre, {juanma} empezó otra construcción.
+Estaba lejos de las casas, en una loma sin nada alrededor. Era una entrada de piedra, una escalera que bajaba hacia la oscuridad y un túnel recto con el suelo cubierto de agua. No tenía decoración.
+No tenía antorchas.
+Era la mina de Los Llanetes, hecha de memoria.
+No era exacta. No podía serlo. {juanma} la levantó a partir de lo que recordaba de unos minutos de linterna y miedo, y la rehízo varias veces. Cambiaba la anchura del túnel, subía y bajaba el techo, quitaba un escalón y lo volvía a poner.
+Al fondo levantó un muro de piedra. Delante del muro colocó un cartel.
+> la otra abertura
+> estaba aquí
+Una noche, {joker} se la encontró por casualidad mientras buscaba arcilla.
+>chat [{joker}] q es esto
+>chat [{proo}] nada
+>chat [{joker}] parece una mina
+>chat [{proo}] no es una mina
+>chat [{joker}] pues q es
+{juanma} se desconectó sin responder.
+{joker} no volvió a entrar.
+
+## El invitado
+
+La figura del bosque volvió a aparecer.
+{juanma} empezó a verla cerca de la casa, en el camino y al otro lado de las ventanas.
+No se acercaba.
+No atacaba.
+A veces permanecía inmóvil durante varios minutos. Otras veces desaparecía cuando {juanma} salía de la casa.
+Él empezó a llamarla el invitado.
+No era un nombre cariñoso. Era una forma de referirse a algo cuya presencia parecía haberse vuelto habitual.
+La criatura no se comportaba como un enemigo corriente. No parecía interesada en matar a los jugadores. Su atención estaba puesta en las casas, los caminos y, especialmente, en {juanma}.
+En una ocasión, {juanma} la vio al final del camino que conducía a la casa de {abel}.
+La figura estaba de pie entre los árboles.
+La cabeza se inclinó ligeramente.
+{juanma} no avanzó.
+La criatura no hizo nada.
+Después de un rato, desapareció.
+{juanma} regresó a su casa y cerró la puerta.
+
+# PARTE VI | Las cosas que imitan
+
+## El rostro
+
+La primera aparición hostil con la skin de {juanma} ocurrió durante una sesión nocturna.
+{juanma} estaba dentro de su casa cuando vio a alguien al otro lado de la ventana.
+La figura tenía su misma skin.
+La misma ropa, la misma altura y las mismas proporciones.
+Pero el rostro era completamente negro.
+No había ojos, nariz, boca ni expresión. La zona frontal de la cabeza parecía una superficie vacía, como si alguien hubiera cubierto la cara con una capa de oscuridad.
+{juanma} salió.
+La figura permaneció inmóvil.
+Él retrocedió.
+La figura giró la cabeza.
+{juanma} volvió a entrar en la casa.
+Cuando miró por la ventana, ya no estaba.
+No se lo contó a los demás.
+
+## Las copias
+
+A partir de entonces comenzaron a aparecer otras figuras.
+Algunas imitaban a jugadores que estaban conectados. Tenían sus skins y se movían de forma parecida, aunque con pequeños errores. Podían detenerse demasiado tiempo, mirar en direcciones equivocadas o repetir movimientos que el jugador acababa de realizar.
+Otras aparecían en lugares donde no había nadie.
+A veces un jugador veía a un compañero a lo lejos y se acercaba para hablar con él. Cuando llegaba, descubría que la figura no tenía nombre o que no reaccionaba como una persona.
+Algunas copias se volvían hostiles.
+Otras simplemente desaparecían.
+En ocasiones, una figura repetía una ruta antigua. Caminaba desde una casa hasta un árbol, se detenía y giraba la cabeza. Después volvía a recorrer el mismo trayecto.
+Parecía una grabación incompleta.
+El servidor había empezado a reproducir fragmentos de actividad que pertenecían a sesiones anteriores.
+
+## Los ausentes
+
+No todas las presencias tenían cuerpo.
+Algunas parecían ser posiciones que el mundo conservaba sin poder reconstruir a la persona que había estado allí.
+Una figura inmóvil podía aparecer a lo lejos y desaparecer al acercarse. En las cuevas, ciertas formas parecían confundirse con la piedra. En algunas casas abandonadas se oían pasos cuando no había nadie dentro.
+Los aldeanos comenzaron a permanecer de cara a las paredes.
+Los animales se quedaban mirando al jugador durante demasiado tiempo.
+Cuando eran golpeados, algunos revelaban cuerpos deformados: vacas de patas demasiado largas, ovejas con seis extremidades y cerdos que se arrastraban con la cabeza invertida.
+No parecía haber una única criatura detrás de todos aquellos fenómenos.
+Eran manifestaciones diferentes.
+Algunas imitaban personas. Otras repetían movimientos. Otras parecían ocupar lugares que habían quedado vacíos.
+El mundo no estaba produciendo una invasión.
+Estaba conservando cosas que no debía conservar.
+
+# PARTE VII | El abandono
+
+## Diciembre de 2016
+
+El servidor fue perdiendo actividad durante diciembre.
+Las clases continuaron. Llegaron los exámenes y las entregas. Los compañeros empezaron a tener otras cosas que hacer y las sesiones se volvieron menos frecuentes.
+El castillo quedó sin terminar.
+La granja siguió produciendo comida que nadie recogía.
+Los caminos dejaron de recibir mantenimiento.
+{juanma} siguió entrando unas cuantas veces.
+En una de sus últimas sesiones, caminó desde su casa hasta la de {abel}. Se detuvo delante de la puerta y permaneció allí varios minutos.
+Después recorrió el camino en sentido contrario, colocando antorchas donde faltaban.
+No construyó nada nuevo.
+Tampoco destruyó nada.
+
+## La última casa
+
+La última versión conocida de la casa de {juanma} conserva la ampliación sin terminar.
+La habitación principal sigue teniendo los mismos cofres. La cama está en el mismo lugar. La entrada a la habitación inferior permanece oculta.
+En la casa de {abel}, las cosas siguen como las dejó.
+Su ampliación no está terminada.
+La terraza conserva las flores.
+La lámpara que {juanma} colocó junto a la puerta sigue allí.
+El camino continúa entre las dos casas.
+No hay una fecha exacta que indique cuándo dejó de conectarse {juanma}. Las copias disponibles no coinciden y los registros están incompletos.
+En algún momento, el mundo dejó de actualizarse.
+La carpeta permaneció guardada.
+Los años pasaron.
+{juanma} no terminó su casa.
+{abel} no volvió a entrar.
+Y el camino siguió allí.
+
+# PARTE VIII | 2026: la recuperación
+
+## Un mundo incompleto
+
+Cuando Dani y Ale recuperaron el servidor, no sabían lo que había ocurrido en noviembre de 2016.
+Recordaban a {abel} y a {juanma}, pero no tenían una cronología clara. Tampoco recordaban todos los detalles de la desaparición.
+La recuperación del mundo sacó a la luz archivos que llevaban años sin abrirse.
+Había varias copias parciales. Algunas conservaban chunks que no aparecían en otras versiones. Los datos de jugador estaban incompletos. Había entidades duplicadas y posiciones que no coincidían entre los registros.
+Parte de aquello podía explicarse por la mezcla de copias.
+No todo.
+
+## Los primeros recorridos
+
+Dani y Ale visitaron el castillo, el spawn y las casas.
+Encontraron registros de chat con nombres conocidos. spamtong631 aparecía en varias conversaciones. 61boy también. Sus mensajes eran normales: bromas, discusiones y comentarios sobre las construcciones.
+{helper} había dejado refugios en cuevas, con carteles y coordenadas para recordar el camino de vuelta.
+{joker} seguía apareciendo en los registros de la granja comunitaria.
+Todo aquello parecía pertenecer a una partida corriente.
+Hasta que llegaron a la casa de {juanma}.
+Allí encontraron la habitación inferior, los cofres y los libros.
+Los documentos no contaban toda la historia, pero permitían reconstruir partes de ella.
+Había notas sobre Los Llanetes.
+Había referencias a una voz.
+Había coordenadas que no coincidían con ningún lugar conocido del mapa de Minecraft.
+Había una lista de cosas que {juanma} intentaba recordar:
+> La entrada.
+> La voz.
+> La luz.
+> {abel} delante.
+> La figura al fondo.
+> El camino de vuelta.
+Y una frase al final:
+> No recuerdo haber visto que saliera.
+
+## El puesto
+
+Dani y Ale decidieron no tocar nada.
+Era una regla extraña para un mundo que habían construido ellos, pero les pareció la única posible.
+Si los objetos de {juanma} estaban en un orden concreto, querían saber cuál era antes de mover nada.
+A unos metros de su casa montaron un puesto: cuatro postes, un techo de lana, una mesa de cartografía, un atril y un cofre. Allí dejaban copias de lo que encontraban. En un cartel escribieron lo único que habían acordado.
+> NO ROMPER NADA
+NicolARark les mandó unas notas sobre los datos de jugador. Las imprimieron en un libro del juego para tenerlas a mano.
+> player: {abel}
+> last_position: [incomplete]
+> last_seen: [unknown]
+> disconnect: [not recorded]
+> status: unresolved
+Ale se lo preguntó por mensaje.
+>msg Ale | ¿Qué significa «unresolved»?
+>msg NicolARark | Que el archivo no está cerrado. Como si la sesión no hubiera terminado.
+>msg Ale | ¿Eso puede pasar?
+>msg NicolARark | Si el servidor se cae, sí.
+>msg Ale | ¿Se cayó?
+NicolARark tardó en contestar.
+>msg NicolARark | No hay ningún registro de que se cayera.
+---
+Siguieron las coordenadas de los carteles de {helper}. Los refugios seguían allí: agujeros en la ladera con una antorcha, una mesa de trabajo y un cartel con el camino de vuelta. Eran pequeños y feos, y en la oscuridad resultaban extrañamente tranquilizadores.
+En uno de ellos, el cartel tenía una línea más.
+> algo alto en el borde
+Ale le escribió a {helper} esa misma noche. {helper} tardó un día en contestar.
+>msg {helper} | No me acuerdo de haber escrito eso.
+Después añadió:
+>msg {helper} | Pero es mi letra.
+
+## La segunda copia
+
+En otra carpeta encontraron una versión distinta de uno de los libros.
+No era idéntica a la primera.
+Tenía varias páginas adicionales y una frase que no aparecía en el original:
+> {abel} entró porque creyó que yo estaba dentro.
+La siguiente página decía:
+> Yo estaba fuera.
+Y la última:
+> La puerta no se cerró sola.
+No había una explicación de qué significaba exactamente aquella frase.
+Según las notas de {juanma}, la mina tenía dos entradas: la boca tapiada y la campana del barranquillo. Pero en sus notas aparecía una tercera, «la otra abertura», que no figuraba en ningún mapa ni en ningún estudio.
+
+## La presencia
+
+Las anomalías empezaron a aparecer con más frecuencia.
+Un jugador idéntico a otro podía quedarse quieto junto a una casa.
+Una figura oscura podía observar desde detrás de los árboles.
+Un movimiento antiguo podía repetirse en el lugar donde había sucedido.
+Los aldeanos permanecían inmóviles mirando a las paredes.
+Los animales se comportaban de manera extraña.
+En las cuevas, algunas formas parecían parte de la roca hasta que el jugador se acercaba demasiado.
+Y la figura alta seguía apareciendo en el bosque.
+No perseguía constantemente al jugador. No atacaba cada vez que aparecía. A menudo se limitaba a observar desde lejos.
+Dani y Ale empezaron a llamarla la Tibicena después de encontrar una nota sobre el término en los documentos de {juanma}.
+No sabían si era el nombre correcto.
+No sabían si la criatura tenía un nombre.
+Solo necesitaban una palabra para referirse a ella.
+
+## El nombre antiguo
+
+La nota no era una explicación académica ni un documento antiguo. Parecía una pequeña investigación personal.
+{juanma} había buscado información sobre las tibicenas, figuras asociadas en algunas fuentes históricas de Canarias con grandes perros o formas animales. Había anotado varias variantes del término y copiado una descripción breve.
+No afirmaba que la criatura fuera una tibicena.
+Había escrito:
+> Si es un perro, no es un perro.
+Debajo:
+> Si es un hombre, tampoco.
+Y al final:
+> No quiero volver a verlo.
+
+## Valsequillo
+
+Ale era de Valsequillo.
+No lo había pensado hasta que leyó las notas. Los Llanetes. El Barranquillo de las Hoyas. La campana. Eran nombres que había oído toda la vida sin prestarles atención, como se oyen los nombres de los sitios por los que se pasa en guagua.
+Su abuelo le había hablado de la mina cuando era pequeña. No como una historia de miedo, sino como se habla de las cosas que no se hacen: no se juega en los estanques, no se cruza el barranco cuando llueve, no se mete uno en las minas. La boca de Los Llanetes estaba tapiada desde antes de que ella naciera. Una vez, con lluvia, se había hundido parte del techo por dentro. Eso también lo sabía todo el mundo.
+Había otra cosa que recordaba sin saber de dónde. Una copla vieja del pueblo, de las que se cantaban sin pensar en lo que decían, hablaba de alguien que llamaba a una ventana de noche y de una muchacha que no abría, porque andaba suelto el perro de San Miguel.
+Ale nunca había preguntado qué perro era ese.
+Escribió a su abuelo esa misma noche. La respuesta llegó por la mañana, con una foto borrosa de la boca tapiada.
+>msg abuelo | eso es de cuando se iba a por agua
+>msg abuelo | q haces preguntando x la mina
+>msg abuelo | no vayas
+Ale no fue.
+Dani tampoco.
+Decidieron que no hacía falta. Todo lo que necesitaban saber, si existía, estaba en el servidor.
+
+# PARTE IX | Lo que ya estaba allí
+
+## El camino
+
+Dani y Ale decidieron regresar a las casas.
+La casa de {abel} estaba exactamente como la habían encontrado. Las flores de la terraza seguían vivas. Los cofres conservaban objetos antiguos y la cama permanecía junto a la pared.
+En una mesa había un libro que no habían visto durante la primera visita.
+Su título era:
+> PARA CUANDO VUELVAS
+La primera página decía:
+> No he terminado el camino.
+La segunda:
+> No sabía que iba a ser la última vez.
+La tercera estaba vacía.
+Dani dejó el libro abierto.
+No había una confesión ni una explicación. Solo una frase que parecía escrita para alguien que ya no podía leerla.
+Salieron de la casa y recorrieron el camino hacia la de {juanma}.
+Las antorchas seguían colocadas en intervalos irregulares. Algunas estaban apagadas. Otras iluminaban tramos que ya no necesitaban luz.
+En mitad de la pendiente, Ale se detuvo.
+—¿Te acuerdas de cuándo dejó de jugar?
+Dani negó con la cabeza.
+—No.
+—Yo tampoco.
+Continuaron caminando.
+
+## La otra abertura
+
+Uno de los refugios de {helper} tenía unas coordenadas que no llevaban a ninguna cueva. Llevaban a una loma vacía, lejos de las casas.
+Allí estaba la galería que {juanma} había construido de memoria.
+Bajaron por la escalera. El agua del túnel les llegaba a los pies. Las paredes eran de piedra desigual, como si se hubieran levantado deprisa o se hubieran rehecho muchas veces. Al fondo estaba el muro, y delante del muro, el cartel.
+Junto al cartel había un cofre. Dentro encontraron un mapa del juego.
+No era un mapa del mundo. Era una fotografía convertida en mapa.
+> 20-11-2016
+[foto:segunda-entrada]
+Una abertura entre vegetación y roca, parcialmente oculta. No se distinguía el interior. La fotografía estaba fechada el día después de la desaparición. Al pasar el cursor por encima, el objeto tenía una línea escrita en su descripción, como si alguien hubiera escrito en el reverso.
+> Volvió conmigo.
+Ale se quedó mirando las tuneras y las cañas de la foto.
+—Esto es el barranquillo —dijo—. El de las Hoyas.
+Dani no supo si {juanma} se refería a {abel}, a la criatura o a otra cosa.
+Ale picó el muro.
+Detrás había piedra. Y, detrás de la piedra, un hueco del tamaño de una persona, sin entrada y sin salida, con una placa de presión en el suelo.
+Ale la pisó.
+No pasó nada.
+Más tarde, revisando los registros de aquella sesión, NicolARark encontró una línea que no pudo explicar. Tenía la misma hora en la que Ale había pisado la placa. No era un mensaje ni un error.
+Era una posición.
+La de {abel}.
+Nadie volvió a pisar la placa. Dani dijo que era mejor así, y Ale no le llevó la contraria, aunque los dos sabían que una placa de presión no abre nada que no esté conectado a algo.
+
+## La habitación inferior
+
+Volvieron a la casa de {juanma}.
+Desde la puerta se veía la loma. Arriba había una estructura de bloques oscuros, alta y estrecha, con dos cuernos curvados hacia atrás y una cola que casi tocaba el suelo. Un brazo bajaba más que la cadera. El otro no estaba terminado.
+No era una estatua acabada.
+Parecía un intento de representar a la figura que {juanma} había visto en la mina.
+Ale se acercó.
+—¿Crees que la hizo para recordar cómo era?
+Dani no respondió.
+Bajaron a la habitación inferior. En una esquina había un cartel que no habían visto la primera vez: estaba de espaldas, pegado a la pared. Ale tuvo que agacharse a su lado para leerlo.
+> {ABEL} NO SALIÓ
+En el último cofre había una captura de pantalla.
+La fecha del archivo era el 8 de noviembre de 2016.
+[foto:captura-0811]
+La imagen mostraba la casa de {juanma} desde el camino. Era una captura normal del servidor, con la construcción todavía sin terminar y las antorchas colocadas alrededor de la entrada.
+Al fondo, entre los árboles, se distinguía una figura.
+Alta.
+Delgada.
+Inmóvil.
+No estaba junto a la casa de {abel} ni cerca de la galería de memoria. Estaba detrás de la casa de {juanma}, mirando hacia el lugar desde donde se había tomado la captura.
+La fecha era anterior a la desaparición.
+Dani abrió otra copia del archivo.
+La figura aparecía en ambas.
+No era una entidad añadida durante la recuperación.
+No era un error de la versión nueva.
+No era un modelo generado en 2026.
+La figura ya estaba en el mundo.
+Ale amplió la imagen.
+La cabeza parecía inclinada hacia un lado. Los brazos eran demasiado largos y el cuerpo demasiado estrecho. No se podía distinguir una cara, pero la posición de la cabeza sugería que estaba mirando directamente a la cámara.
+Dani cerró la captura.
+Durante un rato no hablaron.
+La historia de {abel} seguía sin tener una respuesta definitiva. No sabían qué había ocurrido dentro de la mina, ni qué había escuchado realmente {juanma}, ni por qué había regresado solo.
+Pero había algo que ya no podían ignorar.
+{juanma} no había empezado a ver aquella cosa después de perder a {abel}.
+La había visto antes.
+Y había tenido tiempo de acostumbrarse a ella.
+
+## La última reconstrucción
+
+En una de las copias del mundo había una serie de datos que no coincidían con el resto.
+Una posición asociada a {abel}.
+Una entrada sin una salida correspondiente.
+Una referencia a una sesión que no podía situarse con seguridad en el calendario.
+Los archivos no permitían demostrar que {abel} hubiera vuelto a conectarse después de su desaparición. Tampoco permitían demostrar que nunca lo hubiera hecho.
+Era un registro incompleto.
+Dani revisó las fechas.
+Ale revisó las coordenadas.
+No encontraron nada más.
+El mundo parecía conservar una última posición de {abel}, pero no una explicación de qué había sucedido después.
+La última posición registrada no era una respuesta.
+Era el lugar donde la pregunta seguía abierta.
+
+# EPÍLOGO | Última posición registrada
+
+La última sesión fue corta.
+Dani y Ale entraron una vez más para comprobar que la copia de seguridad estuviera guardada. No tenían intención de explorar. Querían asegurarse de que el servidor pudiera cerrarse sin perder los cambios realizados durante la recuperación.
+El spawn estaba tranquilo.
+El castillo seguía en pie.
+La granja estaba vacía.
+La casa de {juanma} permanecía al otro lado de la ladera.
+La de {abel} seguía al final del camino.
+Dani abrió el registro de jugadores.
+Algunos nombres aparecían asociados a fechas incompletas. Otros tenían entradas duplicadas o posiciones que no coincidían entre las copias recuperadas.
+Entre ellos había una referencia a {abel}.
+No constaba una salida clara.
+Tampoco una conexión que pudiera asociarse con una sesión real de 2026.
+Solo quedaba un registro incompleto, una última posición guardada y una fecha que no permitía establecer cuándo se había producido el cambio.
+Ale se acercó a la casa de {juanma}.
+La puerta estaba cerrada.
+—¿Lo dejamos aquí?
+Dani tardó en responder.
+—Sí.
+Antes de salir, caminaron una última vez por el camino que conectaba las dos casas.
+No añadieron antorchas.
+No rompieron bloques.
+No intentaron arreglar los tramos que estaban mal.
+A mitad de la pendiente, Dani se detuvo.
+Al fondo, entre los árboles, había una figura.
+No parecía un jugador. No tenía nombre sobre la cabeza. Su cuerpo era alto y estrecho, con los brazos colgando a los lados. La cabeza tenía un perfil que recordaba a un perro, aunque no lo suficiente como para estar seguro.
+No se acercó.
+Tampoco desapareció.
+Ale giró la cámara hacia ella.
+Durante unos segundos, los dos la observaron.
+Ale pulsó F2.
+[foto:epilogo-2026]
+Dani abrió el chat.
+No había mensajes nuevos.
+No había conexiones.
+No había nadie más en el servidor.
+La figura seguía mirando desde el bosque.
+Dani cerró el juego.
+El servidor quedó detenido.
+En el registro de la última sesión solo apareció una línea:
+> [LASTSEEN] World saved successfully.
+La copia de seguridad se guardó sin errores.
+La casa de {juanma} quedó donde estaba.
+La de {abel} también.
+Y el camino entre ambas siguió iluminado por las antorchas que alguien había colocado diez años antes.
+
+# ARCHIVO COMPLEMENTARIO | Documentos y registros recuperados
+
+Los siguientes documentos forman parte de los materiales que pueden encontrarse en el mundo. Se reproducen tal y como aparecen: los libros, página a página; los carteles, línea a línea. No todos tienen una fecha exacta. Algunos proceden de copias distintas y pueden contener errores o contradicciones.
+#! Marcado de los documentos: '> //' = página nueva del libro · '~~texto~~' = tachado · '> @N' = desde la etapa N
+
+## Documento 01 — Normas del servidor
+~ Cartel del spawn (septiembre de 2016), copiado en un libro del puesto en 2026
+> NORMAS
+> 1. No robar.
+> 2. No destruir casas ajenas.
+> 3. No matar animales de otros sin permiso.
+> 4. No tocar el castillo sin preguntar.
+> //
+> 5. No construir encima del spawn.
+> 6. Si rompes algo, lo arreglas.
+> 7. No llorar si te matan.
+> //
+> (la 7 la escribió MarranoRajoy)
+
+## Documento 02 — El camino
+~ Libro de {abel}, en el cofre de su casa
+> Juanma dice que el camino es una mierda.
+> No le gusta la curva.
+> Dice que debería ir recto.
+> //
+> Si va recto, hay que quitar medio árbol y queda peor.
+> Lo voy a dejar así.
+> //
+> Total, es mi camino.
+
+## Documento 03 — Una conversación normal
+~ Chat del servidor, octubre de 2016 · copiado en un libro, en la ampliación de {juanma}
+>chat [{abel}] quien tiene madera
+>chat [{proo}] yo
+>chat [{abel}] me das
+>chat [{proo}] ven
+>chat [{abel}] estoy en mi casa
+>chat [{proo}] pues camina
+>chat [{abel}] por eso hice el camino XDD
+
+## Documento 04 — La captura
+~ 2016-11-08_18.41.22.png · convertida en mapa, en el último cofre de la habitación de abajo (dos copias)
+[foto:captura-0811]
+La casa de {juanma} desde el camino. Al fondo, entre los árboles, una figura alta y oscura. No hay ninguna explicación escrita en el archivo.
+
+## Documento 05 — Los Llanetes
+~ Libro de {proo}, en el barril de la habitación de abajo
+> No es un perro.
+> //
+> Lo vi en el barranquillo, cerca de la campana.
+> Estaba de pie entre las cañas.
+> No se movía como una persona.
+> //
+> La boca está tapiada.
+> 14-4-1914
+> //
+> No quiero volver solo.
+> //
+> 27.9## N
+> 15.4## O
+> ~~la otra abertura~~
+> no está en ningún estudio.
+
+## Documento 06 — La búsqueda
+~ Reconstrucción de {dani} y Ale (2026), en el atril del puesto
+> RECONSTRUCCIÓN
+> fecha no confirmada
+> //
+> {abel} y {juanma} salieron durante la tarde.
+> {juanma} regresó solo.
+> //
+> Bajaron desde La Barrera hasta el Barranco de San Miguel. No se conoce con certeza el recorrido exacto. Dijo que se habían separado. No supo decir dónde.
+> //
+> No mencionó al principio la campana de la mina. Tampoco mencionó la voz.
+> //
+> La otra abertura de la que hablan sus notas no aparece en ningún mapa ni en ningún estudio de la mina.
+> //
+> No se ha podido confirmar que {abel} saliera de la mina.
+
+## Documento 07 — Lo que recuerdo
+~ Libro de {proo}, en el barril de la habitación de abajo
+> LO QUE RECUERDO
+> //
+> {abel} estaba delante de mí.
+> La voz salió de dentro.
+> Era mi voz.
+> Yo estaba fuera.
+> //
+> No tendría que haberlo soltado.
+> ~~Me empujó.~~
+> ~~Le empujé.~~
+> ~~No había nadie.~~
+> //
+> No sé si llegó a salir.
+> No sé si me siguió.
+> No sé si volvió conmigo.
+> //
+> No lo dejé allí porque quisiera.
+> No lo dejé allí porque quisiera.
+> No lo dejé allí porque quisiera.
+> //
+> No lo dejé allí porque quisiera.
+
+## Documento 08 — La habitación de abajo
+~ Carteles bajo la casa de {proo}
+> NO CAMBIAR
+> 18:41
+> AQUÍ ESTABA
+> NO ERA UN PERRO / NI UN HOMBRE
+> NO LO DEJÉ / PORQUE / QUISIERA
+> (en el suelo, de espaldas, contra la pared) {ABEL} / NO SALIÓ
+
+## Documento 09 — La última posición
+~ last_position · libro impreso por NicolARark (2026), en el cofre del puesto
+> player: {abel}
+> last_position: [incomplete]
+> last_seen: [unknown]
+> disconnect: [not recorded]
+> status: unresolved
+
+## Documento 10 — La segunda entrada
+~ Fotografía del 20 de noviembre de 2016 · convertida en mapa, en el cofre de la galería de memoria
+[foto:segunda-entrada]
+Una abertura entre vegetación y roca. No se distingue el interior. En la descripción del mapa, como si alguien hubiera escrito en el reverso: «Volvió conmigo.» No se especifica quién volvió ni quién escribió la frase.
+
+## Documento 11 — La tibicena
+~ Libro de {proo}, en el barril de la habitación de abajo
+> He buscado el nombre.
+> Tibicena.
+> //
+> Dicen que eran perros grandes. O animales. No sé.
+> //
+> No era un perro.
+> No era un hombre.
+> No sé qué era.
+> //
+> Si es un perro, no es un perro.
+> Si es un hombre, tampoco.
+> //
+> No quiero volver a verlo.
+
+## Documento 12 — Para cuando vuelvas
+~ Libro de {abel}, en el atril de su casa
+> No he terminado el camino.
+> //
+> No sabía que iba a ser la última vez.
+> //
+> 
+
+## Documento 13 — El cuaderno de {helper}
+~ En el cofre del primer refugio (noviembre de 2016)
+> sitios del server
+> (para no perderse)
+> spawn: la explanada
+> castillo: norte
+> //
+> casa de {abel}: al final del camino de tierra. baja la ladera, curva al oeste.
+> (la curva la hizo para no talar medio árbol)
+> //
+> refugios: uno en cada cueva. antorcha, mesa, cartel con la vuelta.
+> si te pierdes, sigue los carteles.
+> //
+> 10/11
+> saliendo de la cueva del norte.
+> algo alto en el borde.
+> no era un mob.
+> //
+> seguro que era {proo} con una skin rara.
+> no lo pongo en el chat.
+
+## Documento 14 — La galería de memoria
+~ Carteles de la construcción de {proo}, lejos de las casas
+> 14-4-1914 (sobre la entrada)
+> LOS LLANETES / de memoria / no es la real
+> la otra abertura / estaba aquí
+
+## Documento 15 — DSC_0119.JPG
+~ Fotografía de la cámara compacta, 19 de noviembre de 2016 · convertida en mapa, en el último cofre de la habitación de abajo
+[foto:camara-1911]
+La entrada, con flash. Piedra húmeda, raíces, un suelo de tierra que baja. Al fondo, a una altura que no encaja con nada, dos puntos claros.
+
+## Documento 16 — La llamada
+~ Transcripción encontrada en la carpeta old · 19 de noviembre de 2016 · en el cofre del puesto
+>tel | 20:07 · llamada al 112
+>tel OPERADORA | 1-1-2, ¿cuál es su emergencia?
+>tel {juanma} | Mi amigo. No encuentro a mi amigo.
+>tel OPERADORA | ¿Dónde se encuentra ahora mismo?
+>tel {juanma} | Arriba, en la carretera. Por Los Llanetes. En Valsequillo.
+>tel OPERADORA | ¿Cuánto tiempo hace que no lo ve?
+>tel {juanma} | No sé. Una hora. Más.
+>tel OPERADORA | ¿Qué estaban haciendo?
+>tel {juanma} | Caminando. Nos separamos.
+>tel OPERADORA | ¿Puede decirme dónde lo vio por última vez?
+>tel {juanma} | En el barranquillo. Había una entrada pequeña. Entre las tuneras.
+>tel OPERADORA | ¿Está usted herido?
+>tel {juanma} | No.
+>tel OPERADORA | ¿Le oyó llamar? ¿Oyó algo?
+>tel | (once segundos sin respuesta)
+>tel {juanma} | Su voz.
+>tel OPERADORA | ¿Cómo dice?
+>tel {juanma} | Nada. No oí nada.
+>tel OPERADORA | Quédese donde está. Le paso con la Guardia Civil. No cuelgue.
+>tel | (la grabación termina aquí)
+>tel | 20:31 · llamada entrante desde el teléfono de {abel}
+>tel | duración: 41 s · nadie habla · de fondo, agua corriendo
+
+## Documento 17 — El recorte
+~ Canarias7, lunes 21 de noviembre de 2016 · copiado a mano en un libro, en el cofre de la ampliación de {juanma} (y escaneado en la carpeta old)
+> CANARIAS7 · GRAN CANARIA
+> lunes, 21 de noviembre de 2016
+> //
+> BUSCAN A UN JOVEN DESAPARECIDO EN EL BARRANCO DE SAN MIGUEL
+> //
+> Guardia Civil, Protección Civil y vecinos rastrean desde el domingo los bancales y caminos de La Barrera, en Valsequillo.
+> //
+> Un joven de Gran Canaria permanece en paradero desconocido desde la tarde del sábado, cuando salió a caminar con un amigo por la zona de Los Llanetes.
+> //
+> Según fuentes de la investigación, los dos se separaron cuando empezaba a oscurecer. El amigo regresó solo y dio el aviso al 112 pasadas las ocho de la tarde.
+> //
+> La familia denunció la desaparición esa misma noche. El dispositivo, al que se sumaron efectivos de emergencias con perros, se centra en el cauce del barranco, los bancales abandonados y el Barranquillo de las Hoyas.
+> //
+> «Aquí todo el mundo conoce esos caminos», explicaba ayer un vecino de La Barrera. «Pero de noche el barranco es otra cosa. Se oye todo raro.»
+> //
+> El terreno, con desniveles, cañaverales y antiguas infraestructuras de agua, dificulta las labores. Los agentes recuerdan que las minas y galerías de la zona son propiedad privada y peligrosas.
+> //
+> No se descarta ninguna hipótesis. La Guardia Civil pide a quien pudiera haber visto algo en la zona entre las cinco y las nueve de la tarde del sábado que llame al 062.
+> //
+> (al margen, a lápiz)
+> no dice su nombre.
+> no habla de la mina.
+> no habla de la voz.
+
+## Documento 18 — El diario del atril
+~ Libro de {proo}, en el atril de su casa · las páginas aparecen poco a poco
+> 28/09/2016
+> {abel} dice que va a hacer un camino hasta aquí.
+> le he dicho que camine.
+> //
+> 30/09
+> le he ayudado con el camino.
+> la curva sigue estando mal.
+> //
+> octubre
+> le he puesto una lámpara en la puerta. se quejaba de que no veía nada.
+> de nada.
+> @2
+> //
+> finales de octubre
+> había algo entre los árboles. sin nombre. demasiado alto.
+> no hice captura.
+> //
+> 08/11 18:41
+> otra vez. al otro lado del camino. miraba su puerta.
+> giró la cabeza.
+> esta vez sí hice captura.
+> @3
+> //
+> 12/11
+> {abel} ha venido. hemos mirado el bosque desde la terraza. nada.
+> "pues habrá que encontrarlo"
+> //
+> 15/11
+> le he contado lo de los llanetes. no me cree.
+> pero viene.
+> @4
+> //
+> 18/11
+> mañana vamos. se lo enseño y ya.
+> que lo vea alguien más.
+> //
+> 19/11
+> //
+> 21/11
+> he arreglado el camino. no hacía falta.
+> lo he arreglado otra vez.
+> //
+> 22/11
+> he hecho una habitación abajo. debajo del horno.
+> lo demás está allí.
+> @5
+> //
+> 26/11
+> la mina. la he hecho de memoria, lejos.
+> no sale bien. no puede salir bien.
+> //
+> diciembre
+> he ido hasta su puerta.
+> no he entrado.
+> @6
+> //
+> No sé si lo que vi aquella tarde era una cosa o una persona. No sé si {abel} entró porque me oyó o porque oyó mi voz.
+> //
+> Lo único que sé es que volví.
+> Y él no.
+> //
+> La primera vez que lo vi no fue en Los Llanetes.
+> //
+> Fue aquí.
+> Ya estaba aquí.
+
+## Documento 19 — El móvil de {abel}
+~ En un cofre medio hundido, al fondo de la otra abertura · no aparece en ninguna copia: solo existe en el mundo, si alguien llega
+> 19/11/2016 · 20:31
+> batería: 3 %
+> //
+> llamadas
+> saliente · Juanma · 0:41
+> //
+> notas · borrador sin enviar · 20:38
+> estoy dentro
+> te oigo fuera
+> por que no entras
+> //
+> notas · borrador sin enviar · 20:44
+> no eres tu
+> //
+> (la pantalla se apaga)
+
+# APÉNDICE | Las presencias del mundo
+
+Las manifestaciones no deben entenderse como una colección de monstruos independientes que atacan al jugador sin relación entre sí. Son diferentes formas en las que el mundo parece conservar, deformar o reproducir lo que ocurrió.
+
+## {proo} — El que conserva
+
+{juanma} es el centro humano de la historia.
+Su comportamiento nace de la pérdida y de la culpa. Busca cofres, vigila su casa, permanece cerca de los objetos de {abel} y reacciona con violencia cuando alguien modifica aquello que intenta conservar.
+No es simplemente un enemigo. En sus apariciones puede parecer que reconoce al jugador, que espera algo o que intenta proteger un lugar que ya no entiende.
+En las apariciones hostiles utiliza la skin normal de {juanma}, pero la zona frontal de su cara es completamente negra. No tiene ojos, boca, nariz ni rasgos. No debe tener ojos rojos ni dientes. Es la misma persona, pero con una cara que parece haber sido borrada.
+Su agresividad debe sentirse personal: no ataca porque sí, sino cuando alguien invade su casa, altera sus pertenencias o se acerca demasiado a aquello que considera suyo.
+
+## LA TIBICENA — El invitado
+
+Es la presencia original.
+Su cuerpo mide aproximadamente 3,9 bloques de altura. Es muy delgada, con extremidades largas y una cabeza que presenta rasgos caninos sutiles. Desde lejos puede parecer un perro enorme caminando erguido; de cerca, su silueta recuerda a una figura humana deformada.
+No debe parecer un hombre lobo convencional ni un perro antropomórfico simpático.
+Su presencia es escasa. Observa desde lejos, aparece al final de caminos y puede encontrarse detrás de árboles o estructuras. En raras ocasiones persigue al jugador, pero no debe convertirse en un enemigo que aparezca continuamente.
+Su característica más inquietante es la voz. Puede reproducir voces familiares, aunque nunca se confirma si imita a las personas o si el oyente escucha lo que espera escuchar.
+La inspiración en las tibicenas pertenece al imaginario histórico canario, pero la criatura es original. No se confirma que sea una entidad mitológica real ni que su origen esté relacionado directamente con una tradición concreta.
+
+## STAND-IN — El sustituto
+
+Copias imperfectas de jugadores que han estado en el servidor.
+Pueden aparecer con skins conocidas, imitar movimientos y permanecer cerca de lugares que pertenecieron a esos jugadores. Sus reacciones no son completamente correctas.
+Algunas parecen intentar comportarse como personas.
+Otras dejan de imitar y atacan.
+
+## WATCHER — El observador
+
+Una figura oscura que casi siempre está detrás de un tronco, asomada a medias.
+No necesita perseguir al jugador. Su función es hacer que el jugador se pregunte cuánto tiempo lleva allí y si ha estado observándolo desde antes.
+
+## ABSENT — La posición vacía
+
+Una presencia inmóvil que desaparece cuando el jugador se acerca.
+No tiene una identidad estable. Puede aparecer en lugares relacionados con jugadores desaparecidos o con posiciones que el mundo conserva sin poder reconstruir a la persona.
+A veces la posición vacía eres tú: una figura con tu aspecto, a lo lejos, repite un camino que hiciste hace un rato. No siempre lo repite igual. Es una grabación incompleta de algo que ocurrió.
+
+## BELOW-ONES — Lo que permanece debajo
+
+Formas que se confunden con la piedra de las cuevas.
+Algunas permanecen inmóviles. Otras atacan cuando el jugador se acerca demasiado.
+Están asociadas a las zonas subterráneas y a la mina, pero no se explica qué son exactamente.
+
+## LAST RESIDENT — Los que se quedaron
+
+Aldeanos que permanecen inmóviles mirando hacia las paredes.
+No comercian ni siguen sus rutas habituales. Parecen conservar una actividad que ya no tiene sentido.
+En las casas abandonadas, alguien sigue viviendo: pasos, una puerta que estaba cerrada, una silueta en una ventana que no está cuando vuelves a mirar.
+
+## BORROWED — Lo prestado
+
+Animales que se comportan de manera extraña y observan al jugador.
+Son raros. Cuando son golpeados, pueden revelar cuerpos deformados: vacas de patas demasiado largas, ovejas con seis extremidades y cerdos que se arrastran con la cabeza invertida.
+No son animales normales, aunque intenten parecerlo.
+
+# CANON NARRATIVO | Lo que realmente ocurrió
+
+La historia debe sostenerse sobre una verdad humana relativamente clara y un misterio sobrenatural que no se resuelve por completo.
+Lo que sabemos:
+El servidor empezó en septiembre de 2016, durante el curso de ASIR.
+{abel} y {juanma} eran amigos y compartían una parte importante de su vida cotidiana.
+{juanma} vio a la criatura antes de la desaparición.
+{abel} decidió acompañarlo a buscarla el 19 de noviembre de 2016.
+En la mina escucharon voces que parecían proceder de personas conocidas.
+La criatura apareció en la oscuridad y utilizó la voz de {juanma}.
+{juanma} huyó y regresó solo.
+{abel} desapareció y nunca se encontró una explicación concluyente.
+{juanma} quedó marcado por la culpa y empezó a conservar obsesivamente su casa, sus objetos y el camino hacia la casa de {abel}.
+La criatura ya aparecía en el mundo antes de la desaparición.
+En 2026, la recuperación de varias copias parciales hace que las anomalías vuelvan a manifestarse.
+Lo que no sabemos:
+Si {abel} murió, sigue vivo o quedó atrapado en algún lugar.
+Si la criatura era física, sobrenatural o algo que no podemos clasificar.
+Si {juanma} escuchó realmente a {abel} después de huir.
+Qué significa exactamente la frase Volvió conmigo.
+Por qué el servidor conserva una última posición de {abel} sin una salida registrada.
+Si las manifestaciones del mundo son recuerdos, copias, entidades o algo completamente distinto.
+La clave es no confundir misterio con falta de información. El jugador debe poder reconstruir la amistad, la excursión, la huida de {juanma} y la desaparición de {abel}. Lo que debe permanecer sin resolver es la naturaleza de aquello que había en la mina y lo que sucedió después.
+LASTSEEN no trata de un servidor maldito que quiere matar a quien entra.
+Trata de un mundo que conserva el recuerdo de alguien que nunca volvió, de un amigo que no puede perdonarse y de una presencia que ya estaba allí cuando todo empezó.
+El mundo se guardó correctamente.
+Lo que no pudo guardar fue a las personas.
+
+# NOTA | Sobre esta historia
+
+LASTSEEN es una obra de ficción. {abel}, la desaparición, «la otra abertura» de la mina, las llamadas, el recorte de prensa y todos los documentos de este libro son inventados. El recorte de Canarias7 nunca se publicó: es una invención para esta historia.
+Valsequillo de Gran Canaria, La Barrera, el Barranco de San Miguel, el Barranquillo de las Hoyas y la mina de agua de Los Llanetes existen, igual que sus bancales, sus caminos y su historia del agua. Lo que esta historia cuenta que pasó allí no pasó. La «otra abertura» no existe.
+Las minas de agua son propiedad privada, están inundadas en parte y pueden derrumbarse. Nadie debería entrar en ellas ni ir a buscar nada de lo que se cuenta aquí.
+Las tibicenas forman parte del imaginario tradicional de Canarias. La criatura de LASTSEEN es una invención que toma prestado ese nombre; no pretende explicar ni representar ninguna tradición.
+Los nombres de usuario forman parte del reparto, con el consentimiento de sus dueños. Nada de esto ocurrió.
+El mundo se guardó correctamente.
