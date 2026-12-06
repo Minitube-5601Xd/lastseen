@@ -1,3 +1,3 @@
-LASTSEEN 2.0.0-beta8
-https://raw.githubusercontent.com/Minitube-5601Xd/lastseen/refs/heads/main/resourcepack/LASTSEEN-pack-2.0.0-beta8.zip
-sha1 c8f1ba0ffe819c9c66194494d5d5a05d4ea9d9cb
+LASTSEEN 2.0.0-beta8.1
+https://raw.githubusercontent.com/Minitube-5601Xd/lastseen/refs/heads/main/resourcepack/LASTSEEN-pack-2.0.0-beta8.1.zip
+sha1 ccb9a29d0a93d5c5cc764ae4e4bd9c5283d973c6
