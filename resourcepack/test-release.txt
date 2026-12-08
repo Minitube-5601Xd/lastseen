@@ -1,3 +1,3 @@
-LASTSEEN 2.0.0-beta8.2 (revamp del Tibicena)
-https://raw.githubusercontent.com/Minitube-5601Xd/lastseen/refs/heads/main/resourcepack/LASTSEEN-pack-2.0.0-beta8.2.zip
-sha1 f57b46f8a55e4c894d76c1debba67be255b21258
+LASTSEEN 2.0.0 (versión final: lo que guarda)
+https://raw.githubusercontent.com/Minitube-5601Xd/lastseen/refs/heads/main/resourcepack/LASTSEEN-pack-2.0.0.zip
+sha1 3392bd26a2d568d432c5d2cf714bcce1aac54b90
