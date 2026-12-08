@@ -1,3 +1,3 @@
-LASTSEEN 2.0.0 (versión final: lo que guarda)
-https://raw.githubusercontent.com/Minitube-5601Xd/lastseen/refs/heads/main/resourcepack/LASTSEEN-pack-2.0.0.zip
-sha1 3392bd26a2d568d432c5d2cf714bcce1aac54b90
+LASTSEEN 2.1.0 (el huésped)
+https://raw.githubusercontent.com/Minitube-5601Xd/lastseen/refs/heads/main/resourcepack/LASTSEEN-pack-2.1.0.zip
+sha1 8e4f23863ec32068851c30868243d6b4bce5bf74
