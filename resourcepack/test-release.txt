@@ -1,3 +1,3 @@
-LASTSEEN 2.1.0 (el huésped)
-https://raw.githubusercontent.com/Minitube-5601Xd/lastseen/refs/heads/main/resourcepack/LASTSEEN-pack-2.1.0.zip
-sha1 8e4f23863ec32068851c30868243d6b4bce5bf74
+LASTSEEN 2.2.0 (la mesa)
+https://raw.githubusercontent.com/Minitube-5601Xd/lastseen/refs/heads/main/resourcepack/LASTSEEN-pack-2.2.0.zip
+sha1 93eda8449472ffc73523a0a7442fcc2ce0d51f8e
