@@ -1,3 +1,1 @@
-LASTSEEN 2.2.0 (la mesa)
-https://raw.githubusercontent.com/Minitube-5601Xd/lastseen/refs/heads/main/resourcepack/LASTSEEN-pack-2.2.0.zip
-sha1 93eda8449472ffc73523a0a7442fcc2ce0d51f8e
+3.0.0-alpha1 bfb41b6fad05f9a1987dd87faa4286198ab1ddc4
